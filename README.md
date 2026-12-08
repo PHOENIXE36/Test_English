@@ -1,3 +1,3 @@
 # Test_English
 
-feature b
+feature b + c
